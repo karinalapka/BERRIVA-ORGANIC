@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BERRIVA — українські заморожені ягоди для роздрібних покупців та партнерів у Нідерландах.">
+  <meta name="theme-color" content="#f6f1e9">
+  <title>BERRIVA — Organic Berries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement" data-i18n="announcement">Українська ягода. Європейська якість. Нові можливості.</div>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="BERRIVA home">BERRIVA<span>®</span><small>ORGANIC BERRIES</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#story" data-i18n="navStory">Про нас</a>
+      <a href="#products" data-i18n="navProducts">Продукція</a>
+      <a href="#why" data-i18n="navWhy">Переваги</a>
+      <a href="#partnership" data-i18n="navPartners">Співпраця</a>
+      <a href="#contact" data-i18n="navContact">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-btn active" data-lang="uk">UA</button>
+      <span class="lang-divider">/</span>
+      <button class="lang-btn" data-lang="en">EN</button>
+      <a class="header-cta" href="#contact" data-i18n="headerCta">Зв’язатися</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">FROM UKRAINE WITH CARE</p>
+        <h1 data-i18n="heroTitle">Смак природи.<br><em>Можливості без меж.</em></h1>
+        <p class="hero-text" data-i18n="heroText">Заморожені ягоди українського походження для тих, хто цінує природний смак, якість і відповідальний вибір.</p>
+        <div class="hero-buttons">
+          <a class="button button-dark" href="#products" data-i18n="heroButton1">Відкрити каталог <span>↗</span></a>
+          <a class="text-link" href="#partnership" data-i18n="heroButton2">Стати партнером <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span data-i18n="heroNote">Україна → Нідерланди · B2B та B2C</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="images/hero-blackberries.jpg" alt="Свіжі ягоди на світлому фоні" onerror="this.style.display='none'">
+        <div class="hero-stamp"><span>PURE</span><b>by</b><span>NATURE</span><small>UKRAINIAN BERRIES</small></div>
+        <div class="hero-caption" data-i18n="heroCaption">Натуральність у кожній ягоді</div>
+      </div>
+    </section>
+
+    <section class="intro section-wrap" id="story">
+      <div class="section-kicker">01 / <span data-i18n="storyKicker">НАША ФІЛОСОФІЯ</span></div>
+      <div class="intro-content">
+        <h2 data-i18n="storyTitle">Ми поєднуємо<br><em>походження та якість.</em></h2>
+        <div>
+          <p data-i18n="storyText">BERRIVA — навчальна бізнес-концепція бренду заморожених ягід з України, орієнтована на ринок Нідерландів. Ми прагнемо зробити добірні ягоди доступними для домашнього використання, гастрономії та бізнесу.</p>
+          <p class="muted" data-i18n="storySub">Наша ідея — прозора комунікація, уважний підхід до продукту та партнерство, побудоване на довірі.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section-wrap" id="products">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / <span data-i18n="productsKicker">НАШ АСОРТИМЕНТ</span></div><h2 data-i18n="productsTitle">Ягідна колекція</h2></div>
+        <p data-i18n="productsIntro">Чотири знайомі смаки — безліч способів насолоджуватися ними протягом року.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="images/strawberries.jpg" alt="Полуниця"><span>01</span></div>
+          <div class="product-meta"><h3 data-i18n="strawberry">Полуниця</h3><p data-i18n="strawberryDesc">Солодка класика з літнім характером</p></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="images/raspberries.jpg" alt="Малина"><span>02</span></div>
+          <div class="product-meta"><h3 data-i18n="raspberry">Малина</h3><p data-i18n="raspberryDesc">Яскрава ягода з ніжною кислинкою</p></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="images/blueberries.jpg" alt="Чорниця"><span>03</span></div>
+          <div class="product-meta"><h3 data-i18n="blueberry">Чорниця</h3><p data-i18n="blueberryDesc">Насичений смак для щоденних рецептів</p></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="images/blackberries.jpg" alt="Ожина"><span>04</span></div>
+          <div class="product-meta"><h3 data-i18n="blackberry">Ожина</h3><p data-i18n="blackberryDesc">Глибокий ягідний смак і виразний колір</p></div>
+        </article>
+      </div>
+      <p class="small-note" data-i18n="productNote">Асортимент, формат пакування та доступність партій узгоджуються індивідуально.</p>
+    </section>
+
+    <section class="manifesto" id="why">
+      <div class="manifesto-image"><img src="images/blackberries.jpg" alt="Ягоди та природні інгредієнти"></div>
+      <div class="manifesto-content">
+        <div class="section-kicker">03 / <span data-i18n="whyKicker">ЧОМУ BERRIVA</span></div>
+        <h2 data-i18n="whyTitle">Природний вибір.<br><em>Продуманий підхід.</em></h2>
+        <div class="benefit-list">
+          <div><b>01</b><p><strong data-i18n="benefit1Title">Походження з України</strong><span data-i18n="benefit1Text">Фокус на українській ягідній продукції та її потенціалі на європейському ринку.</span></p></div>
+          <div><b>02</b><p><strong data-i18n="benefit2Title">Зручність замороженого формату</strong><span data-i18n="benefit2Text">Ягоди для смузі, десертів, випічки та професійної кухні.</span></p></div>
+          <div><b>03</b><p><strong data-i18n="benefit3Title">Гнучка співпраця</strong><span data-i18n="benefit3Text">Можливість обговорити обсяги, пакування та логістичні умови.</span></p></div>
+          <div><b>04</b><p><strong data-i18n="benefit4Title">Відкрита комунікація</strong><span data-i18n="benefit4Text">Інформація про специфікації та документи надається за запитом.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="market section-wrap">
+      <div class="section-kicker">04 / <span data-i18n="marketKicker">МІЖНАРОДНИЙ НАПРЯМ</span></div>
+      <div class="market-layout">
+        <div><h2 data-i18n="marketTitle">З України —<br><em>до Нідерландів.</em></h2><p data-i18n="marketText">Ми розглядаємо Нідерланди як цільовий ринок для розвитку міжнародної торгівлі замороженими ягодами. Комунікація з партнерами доступна українською та англійською мовами.</p></div>
+        <div class="market-facts">
+          <div><span data-i18n="factMarket">Цільовий ринок</span><strong>Netherlands</strong></div>
+          <div><span data-i18n="factOrigin">Країна походження</span><strong>Ukraine</strong></div>
+          <div><span data-i18n="factLanguages">Мови комунікації</span><strong>UA / EN</strong></div>
+          <div><span data-i18n="factFormats">Формати співпраці</span><strong>B2B / B2C</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="partnership" id="partnership">
+      <div class="partnership-inner">
+        <div class="section-kicker">05 / <span data-i18n="partnerKicker">СПІВПРАЦЯ</span></div>
+        <h2 data-i18n="partnerTitle">Від першого запиту<br>до спільного результату.</h2>
+        <p data-i18n="partnerText">Працюєте в роздрібній торгівлі, дистрибуції, HoReCa або просто шукаєте ягоди для себе? Напишіть нам — обговоримо ваш запит.</p>
+        <a class="button button-light" href="#contact" data-i18n="partnerButton">Обговорити співпрацю <span>↗</span></a>
+      </div>
+      <div class="partner-orbit">B<span>×</span>U</div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="section-kicker">06 / <span data-i18n="contactKicker">ЗВ’ЯЖІМОСЯ</span></div>
+      <div class="contact-grid">
+        <div><h2 data-i18n="contactTitle">Маєте запит?<br><em>Ми на зв’язку.</em></h2><p data-i18n="contactText">Залиште повідомлення або напишіть нам електронною поштою. Будемо раді обговорити можливості.</p><a class="email-link" href="mailto:karinalysenko15@gmail.com">karinalysenko15@gmail.com ↗</a></div>
+        <form id="contactForm" class="contact-form">
+          <label><span data-i18n="formName">Ваше ім’я</span><input type="text" name="name" required placeholder="Name"></label>
+          <label><span data-i18n="formEmail">Електронна пошта</span><input type="email" name="email" required placeholder="email@example.com"></label>
+          <label><span data-i18n="formType">Тип запиту</span><select name="type"><option value="B2B partnership">B2B partnership</option><option value="Retail / personal inquiry">Retail / personal inquiry</option><option value="Other">Other</option></select></label>
+          <label><span data-i18n="formMessage">Повідомлення</span><textarea name="message" rows="4" required placeholder="..."></textarea></label>
+          <button class="button button-dark submit-btn" type="submit"><span data-i18n="formSubmit">Надіслати запит</span> <span>↗</span></button>
+          <p class="form-hint" data-i18n="formHint">Кнопка відкриє вашу поштову програму з підготовленим листом.</p>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="logo logo-footer" href="#home">BERRIVA<span>®</span><small>ORGANIC BERRIES</small></a><p data-i18n="footerLine">Смак природи. Можливості без меж.</p><a href="#home" class="back-top" data-i18n="backTop">Нагору ↑</a></div>
+    <div class="footer-bottom"><span>© Мозолюк Карина, 2026</span><span data-i18n="demo">Навчальний демонстраційний сайт</span><a href="mailto:karinalysenko15@gmail.com">karinalysenko15@gmail.com</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
